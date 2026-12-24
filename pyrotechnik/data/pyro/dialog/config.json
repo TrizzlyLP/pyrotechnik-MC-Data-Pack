@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:confirmation",
+  "title": {
+    "text": "--PYRO/CONFIG--",
+    "color": "gray"
+  },
+  "external_title": "Pyro Config",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "⚠ You can only configure the Pyro Data Pack if you are OP",
+        "color": "gold"
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "⚠ This screen only shows the default config and not the custom when opening",
+        "color": "red"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "type": "minecraft:boolean",
+      "key": "damage",
+      "label": "Damage",
+      "initial": false
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "explode_when_burning",
+      "label": "Explode when burning",
+      "initial": false
+    }
+  ],
+  "yes": {
+    "label": "Save",
+    "action": {
+      "type": "minecraft:dynamic/run_command",
+      "template": "data merge storage pyro:config {damage:$(damage),explode_when_burning:$(explode_when_burning)}"
+    }
+  },
+  "no": {
+    "label": "Cancel"
+  }
+}

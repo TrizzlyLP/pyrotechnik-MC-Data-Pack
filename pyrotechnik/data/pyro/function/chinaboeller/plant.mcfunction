@@ -1,0 +1,3 @@
+tag @s add pyro.planted
+execute align y run tp @s ~ ~ ~
+execute align y positioned ~ ~0.5 ~ run summon block_display ~ ~ ~ {CustomNameVisible:1b,Tags:["pyro.chinaboeller"],CustomName:[{"color":"red","text":"████"},{"color":"black","text":"-----"}],transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-0.25f,-0.5f,-0.25f],scale:[0.5f,0.5f,0.5f]},block_state:{id:"minecraft:tnt"}}

@@ -1,0 +1,5 @@
+$execute as @e[type=interaction, tag=pyro.spruefontaene, nbt={interaction:{player:$(UUID)}}] at @s if entity @e[type=block_display, tag=pyro.spruefontaene, tag=pyro.lit, distance=..1] run return fail
+
+$execute as @e[type=interaction, tag=pyro.spruefontaene, nbt={interaction:{player:$(UUID)}}] at @s as @e[type=block_display, tag=pyro.spruefontaene, sort=nearest, limit=1] run tag @s add pyro.lit
+$execute as @e[type=interaction, tag=pyro.spruefontaene, nbt={interaction:{player:$(UUID)}}] at @s as @e[type=block_display, tag=pyro.spruefontaene, sort=nearest, limit=1] run scoreboard players set @s pyro.spruefontaene.lifetime 600
+$execute as @e[type=interaction, tag=pyro.spruefontaene, nbt={interaction:{player:$(UUID)}}] at @s as @e[type=block_display, tag=pyro.spruefontaene, sort=nearest, limit=1] at @s run playsound weather.rain ambient @a ~ ~ ~ 1 2

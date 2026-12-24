@@ -1,0 +1,2 @@
+give @s snowball[item_model="minecraft:tnt",custom_data={is_chinaboeller:1b},custom_name={"bold":true,"color":"light_purple","italic":false,"text":"Chinaböller"},enchantment_glint_override=true]
+scoreboard players set @s pyro.chinaboeller 100

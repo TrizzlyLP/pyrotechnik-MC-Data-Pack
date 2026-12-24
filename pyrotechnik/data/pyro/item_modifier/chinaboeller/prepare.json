@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:consumable": {
+      "consume_seconds": 0,
+      "animation": "none",
+      "sound": "minecraft:item.firecharge.use",
+      "has_consume_particles": false
+    }
+  }
+}

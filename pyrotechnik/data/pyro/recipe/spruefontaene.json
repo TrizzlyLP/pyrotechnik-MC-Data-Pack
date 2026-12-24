@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:blaze_powder",
+    "minecraft:paper",
+    "minecraft:paper",
+    "minecraft:paper",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "minecraft:bat_spawn_egg",
+    "components": {
+      "minecraft:custom_name": {
+        "text": "Sprühfontäne",
+        "color": "light_purple",
+        "bold": true,
+        "italic": false
+      },
+      "minecraft:item_model": "minecraft:red_candle",
+      "minecraft:entity_data": {
+        "id": "minecraft:interaction",
+        "Tags": [
+          "pyro.spruefontaene"
+        ],
+        "width": 0.25,
+        "height": 0.5
+      }
+    },
+    "count": 2
+  }
+}

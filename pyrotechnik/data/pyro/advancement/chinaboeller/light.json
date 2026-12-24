@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "using_item": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:paper",
+          "predicates": {
+            "minecraft:custom_data": {
+              "is_chinaboeller": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pyro:chinaboeller/give_lit/delay"
+  }
+}
