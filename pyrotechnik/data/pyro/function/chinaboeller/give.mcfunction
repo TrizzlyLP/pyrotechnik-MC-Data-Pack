@@ -1,1 +1,1 @@
-$give @s paper[item_model="minecraft:tnt",custom_data={is_chinaboeller:1b},custom_name={"bold":true,"color":"light_purple","italic":false,"text":"Chinaböller"}] $(count)
+$give @s paper[item_model="minecraft:tnt",custom_data={is_chinaboeller:1b},item_name={"bold":true,"color":"light_purple","text":"Chinaböller"}] $(count)

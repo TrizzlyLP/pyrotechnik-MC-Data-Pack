@@ -12,18 +12,17 @@
   "result": {
     "id": "minecraft:snowball",
     "components": {
-      "minecraft:custom_name": {
-        "text": "Knallerbse",
-        "color": "light_purple",
-        "bold": true,
-        "italic": false
-      },
       "minecraft:custom_data": {
         "is_knallerbse": true
       },
       "minecraft:use_cooldown": {
         "seconds": 0.5,
         "cooldown_group": "pyro:knallerbse"
+      },
+      "minecraft:item_name": {
+        "text": "Knallerbse",
+        "color": "light_purple",
+        "bold": true
       }
     },
     "count": 4

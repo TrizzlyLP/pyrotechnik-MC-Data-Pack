@@ -1,2 +1,2 @@
-summon block_display ~ ~ ~ {Tags:["pyro.spruefontaene"],block_state:{id:"minecraft:red_candle"}}
+summon block_display ~ ~ ~ {Tags:["pyro.spruefontaene"],transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,0f,-0.5f],scale:[1f,1f,1f]},block_state:{id:"minecraft:red_candle"}}
 tag @s add pyro.planted

@@ -16,13 +16,12 @@
       "minecraft:custom_data": {
         "is_chinaboeller": true
       },
-      "minecraft:custom_name": {
+      "minecraft:item_model": "minecraft:tnt",
+      "minecraft:item_name": {
         "text": "Chinaböller",
         "color": "light_purple",
-        "bold": true,
-        "italic": false
-      },
-      "minecraft:item_model": "minecraft:tnt"
+        "bold": true
+      }
     },
     "count": 1
   }

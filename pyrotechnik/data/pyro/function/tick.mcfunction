@@ -35,13 +35,18 @@ execute as @e[type=snowball, nbt={Item:{components:{"minecraft:custom_data":{is_
 
 ## Sprühfontäne
 #  plant
+execute as @e[type=interaction, tag=pyro.spruefontaene, tag=!pyro.planted] at @s if entity @e[type=interaction, tag=pyro.spruefontaene, tag=pyro.planted, distance=..0.1] run summon item ~ ~ ~ {PickupDelay:10,Motion:[0.01,0.2,0.01],Item:{id:"minecraft:bat_spawn_egg",count:1,components:{"minecraft:entity_data":{id:"minecraft:interaction",width:0.25f,height:0.5f,Tags:["pyro.spruefontaene"]},"minecraft:item_model":"minecraft:red_candle","minecraft:item_name":{"bold":true,"color":"light_purple","text":"Sprühfontäne"}}}}
+execute as @e[type=interaction, tag=pyro.spruefontaene, tag=!pyro.planted] at @s if entity @e[type=interaction, tag=pyro.spruefontaene, tag=pyro.planted, distance=..0.1] run kill @s
+execute as @e[type=interaction, tag=pyro.spruefontaene] at @s if block ~ ~-1 ~ air run summon item ~ ~ ~ {PickupDelay:10,Motion:[0.01,0.2,0.01],Item:{id:"minecraft:bat_spawn_egg",count:1,components:{"minecraft:entity_data":{id:"minecraft:interaction",width:0.25f,height:0.5f,Tags:["pyro.spruefontaene"]},"minecraft:item_model":"minecraft:red_candle","minecraft:item_name":{"bold":true,"color":"light_purple","text":"Sprühfontäne"}}}}
+execute as @e[type=interaction, tag=pyro.spruefontaene] at @s if block ~ ~-1 ~ air run kill @e[type=block_display, tag=pyro.spruefontaene, sort=nearest, limit=1, distance=..0.1]
+execute as @e[type=interaction, tag=pyro.spruefontaene] at @s if block ~ ~-1 ~ air run kill @s
 execute as @e[type=interaction, tag=pyro.spruefontaene] unless entity @s[tag=pyro.planted] at @s run function pyro:spruefontaene/plant
 #  light
 execute as @e[type=interaction, tag=pyro.spruefontaene] on target if data entity @s {SelectedItem:{id:"minecraft:flint_and_steel"}} run function pyro:spruefontaene/light with entity @s
 execute as @e[type=interaction, tag=pyro.spruefontaene, nbt={interaction:{}}] run data remove entity @s interaction
 #  lifetime
 execute as @e[type=block_display, tag=pyro.spruefontaene, tag=pyro.lit] run scoreboard players remove @s pyro.spruefontaene.lifetime 1
-execute as @e[type=block_display, tag=pyro.spruefontaene, tag=pyro.lit, scores={pyro.spruefontaene.lifetime=..-60}] run kill @e[type=interaction, tag=pyro.spruefontaene, sort=nearest, limit=1]
+execute as @e[type=block_display, tag=pyro.spruefontaene, tag=pyro.lit, scores={pyro.spruefontaene.lifetime=..-60}] at @s run kill @e[type=interaction, tag=pyro.spruefontaene, sort=nearest, limit=1]
 execute as @e[type=block_display, tag=pyro.spruefontaene, tag=pyro.lit, scores={pyro.spruefontaene.lifetime=..-60}] run kill @s
 #  sound
 execute as @e[type=block_display, tag=pyro.spruefontaene, tag=pyro.lit] run scoreboard players add @s pyro.spruefontaene.sound 1

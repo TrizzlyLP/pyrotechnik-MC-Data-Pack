@@ -1,1 +1,1 @@
-give @s bat_spawn_egg[item_model="minecraft:red_candle",entity_data={id:"minecraft:interaction",width:0.25f,height:0.5f,Tags:["pyro.spruefontaene"]},custom_name={"bold":true,"color":"light_purple","italic":false,"text":"Sprühfontäne"}] 1
+$give @s bat_spawn_egg[item_model="minecraft:red_candle",entity_data={id:"minecraft:interaction",width:0.25f,height:0.5f,Tags:["pyro.spruefontaene"]},item_name={"bold":true,"color":"light_purple","text":"Sprühfontäne"}] $(count)

@@ -1,1 +1,1 @@
-$give @s snowball[custom_data={is_knallerbse:1b},custom_name={"bold":true,"color":"light_purple","italic":false,"text":"Knallerbse "},use_cooldown={seconds:0.5,cooldown_group:"pyro:knallerbse"}] $(count)
+$give @s snowball[custom_data={is_knallerbse:1b},use_cooldown={seconds:0.5,cooldown_group:"pyro:knallerbse"},item_name={"bold":true,"color":"light_purple","text":"Knallerbse"}] $(count)
