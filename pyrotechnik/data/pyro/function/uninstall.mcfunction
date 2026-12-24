@@ -4,6 +4,8 @@ tellraw @s [{"color":"green","text":"Everything form the Data Pack is removed\n"
 scoreboard objectives remove pyro.chinaboeller
 scoreboard objectives remove pyro.chinaboeller.delay
 scoreboard objectives remove pyro.fire
+scoreboard objectives remove pyro.spruefontaene.lifetime
+scoreboard objectives remove pyro.spruefontaene.sound
 
 ## remove storage
 data remove storage pyro:config {}
